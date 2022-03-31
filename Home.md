@@ -15,3 +15,12 @@ https://drive.google.com/file/d/1IYhD9zjM46LIVsYNU_Fo3_a6sVr3_pXH/view?usp=shari
 https://www.nature.com/articles/s41598-021-00053-8.pdf PDF of the original study 
 
 https://osf.io/wsnzr/?view_only=319a53cf1bf542bbbe538aba37916537
+
+https://www.creative-tim.com/learning-lab/react/overview/vision-ui-dashboard/?ref=readme-vudreact
+
+https://github.com/creativetimofficial/vision-ui-dashboard-react/
+
+https://www.callicoder.com/spring-5-reactive-webclient-webtestclient-examples/
+
+HOMEBREW_NO_AUTO_UPDATE=1 brew install node@16
+
